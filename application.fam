@@ -1,0 +1,13 @@
+App(
+    appid="raw_to_bin",
+    name="RAW to BinRAW",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="raw_to_bin_app",
+    requires=["gui", "dialogs", "storage"],
+    stack_size=4096,
+    sources=["app.c", "convert.c"],
+    fap_version="1.1.1",
+    fap_icon="bell_10px.png",
+    fap_category="Sub-GHz",
+    fap_description="RAW to BinRAW with pulse analysis and automatic OOK rate selection",
+)

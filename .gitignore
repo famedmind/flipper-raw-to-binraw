@@ -1,0 +1,10 @@
+/dist/
+/.vscode/
+/build/
+__pycache__/
+*.sub
+*.elf
+*.fap
+*.zip
+*.log
+.env
