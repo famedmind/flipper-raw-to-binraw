@@ -1,5 +1,3 @@
-<img src="docs/icon_preview.png" align="right" width="72" alt="Ringing bell app icon">
-
 # RAW to BinRAW
 
 Convert Flipper Zero Sub-GHz RAW recordings to BinRAW directly on the microSD card. Inspect pulse timing, keep the original preset or let the app select an OOK rate. The app writes a new file beside the recording and never transmits.
